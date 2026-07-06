@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Footer from '@/components/layout/Footer';
 import { useRequireAuth } from '@/lib/hooks/useAuth';
 import { useAuthStore } from '@/lib/store/auth.store';
 
@@ -42,7 +43,8 @@ export default function DashboardPage() {
   const remaining = usage?.remaining;
 
   return (
-    <div className="px-5 py-7 md:px-8 md:py-8 pb-28">
+    <>
+      <div className="px-5 py-7 md:px-8 md:py-8 pb-16">
       <div className="mb-7 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-bright">Akun Saya</p>
@@ -90,6 +92,8 @@ export default function DashboardPage() {
           </Link>
         ))}
       </div>
-    </div>
+      </div>
+      <Footer className="mt-0" />
+    </>
   );
 }

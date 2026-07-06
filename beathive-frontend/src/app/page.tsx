@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Footer from '@/components/layout/Footer';
 
 interface Category {
   id: string;
@@ -107,7 +108,8 @@ export default async function HomePage() {
   ];
 
   return (
-    <div className="relative overflow-hidden">
+    <>
+      <div className="relative overflow-hidden">
 
       {/* ─── Hero ─────────────────────────────────────────── */}
       <section className="relative min-h-[85vh] flex flex-col items-center justify-center text-center px-4 py-20">
@@ -278,6 +280,8 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-    </div>
+      </div>
+      <Footer />
+    </>
   );
 }

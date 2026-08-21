@@ -353,7 +353,6 @@ model CreatorEarning {
 
   wallet CreatorWallet @relation(fields: [walletId], references: [id])
 
-  @@unique([walletId, downloadId]) // prevents duplicate earnings from race conditions
   @@index([walletId])
   @@map("creator_earnings")
 }
